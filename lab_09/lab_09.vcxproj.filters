@@ -16,10 +16,24 @@
     <Filter Include="main">
       <UniqueIdentifier>{c9fad509-54fa-47cf-a631-b2352a224744}</UniqueIdentifier>
     </Filter>
+    <Filter Include="code">
+      <UniqueIdentifier>{b6edca79-7c6f-4a9a-915a-95cb184148d4}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="main.cpp">
       <Filter>main</Filter>
     </ClCompile>
+    <ClCompile Include="analysis.cpp">
+      <Filter>code</Filter>
+    </ClCompile>
+    <ClCompile Include="functions.cpp">
+      <Filter>code</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Header.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
